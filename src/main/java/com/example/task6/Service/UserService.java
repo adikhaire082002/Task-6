@@ -11,6 +11,6 @@ public interface UserService {
     public String add(UserDto user);
     public User get(int id);
     public String delete(int id);
-    public String update(UserDto user,int id);
+    public String update(UserDto user,int userId);
     public List<User> findAll();
 }

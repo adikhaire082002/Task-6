@@ -26,7 +26,7 @@ public class GlobalException {
     }
 
     @ExceptionHandler(RuntimeException.class)
-    public ResponseEntity<?> handlerRuntimeException(RuntimeException ex) {
-        return new ResponseEntity<>(ex.getMessage(),HttpStatus.BAD_REQUEST);
+    public ResponseEntity<?> handlerRuntimeException(RuntimeException e) {
+        return new ResponseEntity<>(e.getMessage(),HttpStatus.BAD_REQUEST);
     }
 }

@@ -14,6 +14,8 @@ public class UserMapper {
                 user.setPassword(dto.getPassword());
                 user.setEmail(dto.getEmail());
                 user.setAddress(dto.getAddress());
+                user.setPhone(dto.getPhone());
+                user.setAge(dto.getAge());
                 return user;
     }
 
@@ -22,6 +24,8 @@ public class UserMapper {
         user.setPassword(dto.getPassword());
         user.setEmail(dto.getEmail());
         user.setAddress(dto.getAddress());
+        user.setPhone(dto.getPhone());
+        user.setAge(dto.getAge());
         return user;
     }
 }

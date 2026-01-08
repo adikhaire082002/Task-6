@@ -50,8 +50,7 @@ public class UserServiceImpl implements UserService {
 
     }
 
-    @Override
-    public String update(UserDto userDto,int id) {
+    @Override    public String update(UserDto userDto,int id) {
         try{
             User user = userRepo.findById(id).get();
             User user1 = userMapper.dtoToUser(user, userDto);

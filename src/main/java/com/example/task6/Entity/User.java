@@ -15,9 +15,11 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
 
+    private String phone;
     private String name;
     private String email;
     private String address;
     private String password;
+    private int age;
 
 }
